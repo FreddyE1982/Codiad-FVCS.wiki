@@ -29,3 +29,4 @@ Made my first few commits. All my files have to be cleaned, local settings from 
 **Things I consider adding**
 
 * Standalone GUI for FVCS
+* Option to store file version content in database instead as files
